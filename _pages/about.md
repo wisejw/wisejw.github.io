@@ -24,7 +24,8 @@ If you are interested in my research or have any questions, suggestions, or coll
 
 
 # 🔥 News
-- **[May. 2026]** &nbsp;📢📢 One paper is accepted by <a href="https://www.sciencedirect.com/journal/information-processing-and-management/"><strong>Information Processing & Management(IPM)</strong></a> (CCF-B, CAS Q1, IF=8.1) (Major contributor).
+- **[Dec. 2026]** &nbsp;📢📢 One paper is accepted by <a href="https://aaai.org/conference/aaai/aaai-27/"><strong>AAAI 2027</strong></a> (CCF-A) (Major contributor).
+- **[May. 2026]** &nbsp;🎉🎉 One paper is accepted by <a href="https://www.sciencedirect.com/journal/information-processing-and-management/"><strong>Information Processing & Management(IPM)</strong></a> (CCF-B, CAS Q1, IF=8.1) (Major contributor).
 - **[Apr. 2026]** &nbsp;🎉🎉 One paper is accepted by <a href="https://journals.sagepub.com/home/web/"><strong>Web Intelligence</strong></a> (CCF-C, CAS Q4) (Major contributor).
 - **[Mar. 2026]** &nbsp;🎉🎉 One paper is accepted by <a href="http://xwxt.sict.ac.cn/EN/home/"><strong>Journal of Chinese Computer Systems(小型微型计算机系统)</strong></a> (CCF-Q2) (Major contributor).
 - **[Apr. 2025]** &nbsp;🎉🎉 One paper is accepted by <a href="https://2025.ijcai.org/"><strong>IJCAI 2025</strong></a> (CCF-A) (Student first-author).
@@ -91,9 +92,22 @@ _AAAI Conference on Artificial Intelligence (AAAI), 2025._
 <div class='paper-box'>
 <div class='paper-box-text' markdown="1">
   
+[**SAFE: Soft-Trimmed Alignmentand Fusion with Confidence Estimationfor Multi-Modal Knowledge Graph Completion**](https://aaai.org/conference/aaai/aaai-27/),
+
+Meng Chen, <strong>Jiawei Wang</strong>, HengZhi Liu, Miao Zhang<sup>✉</sup>, Ziyi Huang, Lijun Xu, Hui Chen, Jingfeng Liu, Zheng Li
+
+_AAAI Conference on Artificial Intelligence (AAAI), 2027._
+
+</div>
+</div>
+
+
+<div class='paper-box'>
+<div class='paper-box-text' markdown="1">
+  
 [**Noise-robust item modeling and dynamic multiview contrastive learning for multimodal recommendation**](https://doi.org/10.1016/j.ipm.2026.104896),
 
-ZiHao Gong, <strong>Jiawei Wang</strong>, Po Hu, Ming Dong, YaMin Li, ZhiFei Li, Yan Zhang, Miao Zhang<sup>✉</sup>,
+ZiHao Gong, <strong>Jiawei Wang</strong>, Po Hu, Ming Dong, YaMin Li, ZhiFei Li, Yan Zhang, Miao Zhang<sup>✉</sup>
 
 _Information Processing & Management (IPM), 2026._
 
@@ -122,7 +136,7 @@ _Web Intelligence (WI), 2026._
   
 [**Dual Relational Hypergraphs with Fused Representation Alignment for Cognitive Diagnosis**](https://link.cnki.net/urlid/21.1106.TP.20260319.1742.007),
 
-Xiaolian Zhu, Miao Zhang, Kui Xiao<sup>✉</sup>, Hao Zhou, <strong>Jiawei Wang</strong>,
+Xiaolian Zhu, Miao Zhang, Kui Xiao<sup>✉</sup>, Hao Zhou, <strong>Jiawei Wang</strong>
 
 _Journal of Chinese Computer Systems(小型微型计算机系统), 2026._
 
@@ -148,8 +162,8 @@ _Journal of Chinese Computer Systems(小型微型计算机系统), 2026._
 
 # 💬 Services
 <strong>Reviewers:</strong>
-- Serving as a PC or reviewer for conferences/journals: _AAAI 2025-2027_, _IJCAI 2025-2026_, _CAAI TRIT_.
-- As an external reviewer, I have reviewed for _TKDE_, _TMM_, _IP&M_ and _IJCNN_.
+- Serving as a PC or reviewer for conferences/journals: _AAAI 2025-2027_,  _WWW 2027_, _IJCAI 2025-2027_, _CAAI transactions on intelligence technology(CAAI TRIT)_, _Frontiers of Computer Science(FCS)_.
+- As an external reviewer, I have reviewed for _TKDE_, _TMM_, _IP&M_, _ICME_ and _IJCNN_.
 - <strong>I am eager to contribute as a reviewer for conferences or journals.</strong>
 
 <strong>Memberships:</strong>
